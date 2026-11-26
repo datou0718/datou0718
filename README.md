@@ -6,7 +6,7 @@ Ph.D. Student in Electrical and Computer Engineering at Duke University
 
 ## Research
 
-In-Memory Computing · Hardware-Algorithm Co-Design · Content-Addressable Memory
+In-Memory Computing · Hardware-Algorithm Co-Design · Machine Learning
 
 - Explore Potential Applications
 - Extend Hardware Capabilities
